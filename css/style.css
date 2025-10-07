@@ -1,0 +1,338 @@
+archivo-black-regular {
+  font-family: "Archivo Black", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+michroma-regular {
+  font-family: "Michroma", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+ruslan-display-regular {
+  font-family: "Ruslan Display", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+roboto-<uniquifier> {
+  font-family: "Roboto", sans-serif;
+  font-optical-sizing: auto;
+  font-weight:<weight>;
+  font-style:normal;
+  font-variation-settings:
+    "wdth" 100;
+}
+#encabezado {
+    background-image: url("/imagenes/parque-roca.jpg");   
+  background-size: cover;              
+  background-position:above;   
+  background-repeat: no-repeat;        
+  height: 100vh;
+  width: 100%;
+  height: 600px;
+  object-fit: cover;
+  position: relative;
+}
+#encabezado1 {
+    color: rgba(255, 255, 255, 0.87);
+  font-family:"Ruslan Display", sans-serif;
+    font-size: 130px;
+    margin: 0;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    font-weight: 700;
+    text-align: center;
+}
+#encabezado2 {
+    font-family:"Michroma", sans-serif;
+    color: rgb(255, 255, 255);
+    font-size: 25px;
+    font-weight: 300;
+    letter-spacing: 1px;
+    text-align: center;
+}
+#encabezado3 {
+    font-family:"Michroma", sans-serif;
+   font-size: 45px;
+    font-weight: 300;
+    letter-spacing: 1px;
+    color: rgb(255, 255, 255);
+    text-align: center;
+}
+#menu {
+    background: linear-gradient(135deg, #01381a, #053436);
+    padding: 15px 0;
+    font-family: sans-serif;
+   bottom: 0;
+}
+#menuinicio {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    margin: 1%;
+}
+#inicio {
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+    font-size: 20px;
+    padding: 10px 20px;
+}
+#grilla {
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+    font-size: 20px;
+    padding: 10px 20px;
+   font-family:sans-serif
+}
+#contacto {
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+    font-size: 18px;
+    padding: 10px 20px;
+}
+#pagina-inicio {
+    text-align: center;
+    font-size: 25px;
+    font-family:"Roboto", sans-serif;
+    background-color: rgb(255, 255, 255);
+}
+#AngieFest-2026{
+    font-family: "Ruslan Display", sans-serif;
+    font-size: 45px;
+    color: rgb(206, 176, 142);
+}
+#video {
+    text-align: center; 
+}
+#video-promocion {
+    border-radius: 12px;
+    box-shadow: 0 4px 20px rgba(0, 2, 0, 0.3);
+    width: 80%;
+}
+#artistas-invitados{
+    text-align: center;
+    background-color: #cfb98a;
+    font-family: "Roboto", sans-serif;
+    color: aliceblue;
+    font-size: 25px;
+    display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+  padding: 50px;
+}
+#babasonicos{
+   flex-direction: column;
+   text-align: center;
+  width: 200px; 
+  transition: transform 0.2s ease;
+}
+#conociendorusia{
+    flex-direction: column;
+   text-align: center;
+  width: 200px;
+  transition: transform 0.2s ease;
+}
+#elkuelgue{
+    flex-direction: column;
+   text-align: center;
+  width: 200px; 
+  transition: transform 0.2s ease;
+}
+#koyno{
+    flex-direction: column;
+   text-align: center;
+  width: 200px;
+  transition: transform 0.2s ease;
+}
+#entrevista{
+     font-family: "Roboto", sans-serif;
+     color: #01381a;
+}
+#mapayvideo {
+     width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 50px;
+  margin-top: 40px;
+text-align: center;}
+ 
+  #ubi{
+  margin-bottom: 20px;
+  font-weight: 600;
+  color: #8b774a;
+  font-family:"Roboto", sans-serif;
+}
+#mapa{
+width: 100%;
+  max-width: 100%;
+  height: 450px;
+  border: none;
+  border-radius: 8px;}
+
+.piedepagina{
+    background-color: rgb(15, 15, 15);
+    text-align: center;
+    color: rgb(255, 255, 255);
+    height: 80px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;}
+
+/* pagina 2------------------------------------------------------------------------------------------*/
+
+.nuestragrilla{
+   
+    background-color: rgb(221, 190, 153);
+    width: 100%;
+}
+#programacion{ 
+    font-family:"Ruslan Display", sans-serif;
+    text-align: center;
+    font-size: 45px;
+    color: rgb(255, 255, 255);
+}
+.menu2{
+ background: linear-gradient(135deg, #01381a, #053436);
+    padding: 15px 0;
+    font-family: sans-serif;
+   bottom: 0;
+   width: 100%;
+}
+#listamenu{
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    margin: 1%;
+}
+#irainicio{
+   text-decoration: none;
+    color: white;
+    font-weight: bold;
+    font-size: 20px;
+    padding: 10px 20px;
+}
+#irapreventa{
+text-decoration: none;
+    color: white;
+    font-weight: bold;
+    font-size: 20px;
+    padding: 10px 20px;
+}
+#imagengrilla{
+    height:80%;
+    width: 90%;
+    background-position:above;
+    text-align: center;  
+}
+.infoartistas{
+    background-color: #ffd6b4;
+    text-align: center;
+}
+#subtituloinforartistas{
+    font-family:"Michroma", sans-serif;
+}
+#viernes{
+    font-size:"Michroma", sans-serif;
+    font-size: x-large;
+
+}
+.listaartistasviernes{
+    list-style: none;
+}
+#tablaescenarios{
+    background-color: #94c49c;
+    text-align: center;
+    height: 200px;
+    width: 600px;
+}
+#enunmismolugar{
+    font-family:"Michroma", sans-serif;
+}
+#festival{
+    font-family: "Roboto", sans-serif;
+    text-align: right;
+}
+#objetosnopermitidos{
+    background-color: rgb(27, 27, 27);
+    color: #ffffff;
+    text-align: center;
+    font-family: "Michroma", sans-serif;
+}
+.piedepagina2{
+    background-color: rgb(27, 27, 27);
+    text-align: center;
+    color: rgb(255, 255, 255);
+    height: 80px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;}
+/*--------------------------------------------------------------------*/
+#formulario{
+    font-family:"Ruslan Display", sans-serif;
+    background-color: rgb(221, 190, 153);
+    width: 100%;
+    height: 70px;
+    color: #ffffff;
+    text-align: center;
+}
+#consultas{
+    font-family: "Michroma", sans-serif;
+    }
+#menuinicio3{
+    background: linear-gradient(135deg, #01381a, #053436);
+    padding: 15px 0;
+    font-family: sans-serif;
+   bottom: 0;
+   width: 100%;
+}
+#listainicio3{
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    margin: 1%;
+}
+#irainicio3{
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+    font-size: 20px;
+    padding: 10px 20px;
+}
+#iranuestrasredes{
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+    font-size: 20px;
+    padding: 10px 20px;
+}
+#iracontacto{
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+    font-size: 20px;
+    padding: 10px 20px;
+}
+#infodecontacto{
+    background-color: rgb(24, 24, 24);
+    color: #d3d2d1;
+    font-family: "Michroma", sans-serif;
+    text-align: center;
+    width: 100%;
+    height: 100%;
+}
+#redessociales{
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    background-color:rgb(255, 255, 255);
+    width: 100%;
+    height: 100%;
+    color: #000000;
+    justify-content: center;
+
+}
+#piedepagina3{
+     background-color: rgb(15, 15, 15);
+    text-align: center;
+    color: rgb(255, 255, 255);
+    height: 80px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
